@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bare Haven | Esthetics Studio in Atlanta, GA</title>
+<meta name="description" content="Bare Haven, a calm esthetics studio with Jodi W. at 5611 West Fayetteville Road, Suite 111, Atlanta, GA 30349. Walk-ins welcome, free parking, cash or card.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ivory:#FAF7F2; --sand:#F1EBE1; --char:#1B1918; --char2:#2A2725;
+  --terra:#C86D51; --terra-deep:#A24F36; --rose:#E9C9BB;
+  --muted:#5E5853; --line:#E0D8CB; --dim-d:#C9C1B7;
+  --f-serif:"Cormorant Garamond","Georgia","Times New Roman",serif;
+  --f-body:"Instrument Sans","Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;height:auto;background:var(--ivory);color:var(--char);font-family:var(--f-body);font-size:17px;line-height:1.65;-webkit-text-size-adjust:100%}
+img{max-width:100%;height:auto}
+svg{display:block;width:100%;height:auto}
+a{color:inherit}
+.wrap{width:100%;max-width:1080px;margin:0 auto;padding-left:22px;padding-right:22px}
+h1,h2,h3{font-family:var(--f-serif);font-weight:600;margin:0;line-height:1.02;letter-spacing:-.005em}
+:focus-visible{outline:3px solid var(--terra-deep);outline-offset:3px}
+.eyebrow{font-weight:600;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--terra-deep)}
+.dark .eyebrow{color:var(--rose)}
+
+.btn{display:inline-block;font-family:var(--f-body);font-weight:600;font-size:.95rem;letter-spacing:.04em;text-decoration:none;text-align:center;padding:15px 28px;border-radius:999px;border:2px solid var(--terra);background:var(--terra);color:var(--char);cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.btn:hover{background:#D67F63;border-color:#D67F63}
+.btn.alt{background:transparent;border-color:var(--char);color:var(--char)}
+.btn.alt:hover{background:var(--char);color:var(--ivory);border-color:var(--char)}
+.dark .btn.alt{border-color:var(--ivory);color:var(--ivory)}
+.dark .btn.alt:hover{background:var(--ivory);color:var(--char)}
+.btns .btn{margin:0 10px 12px 0}
+
+.concept{background:var(--char);color:var(--dim-d);font-size:.78rem;text-align:center;padding:8px 16px}
+.concept b{color:var(--ivory);font-weight:600}
+
+/* header */
+header.top{background:var(--ivory);border-bottom:1px solid var(--line)}
+header.top .wrap{padding-top:18px;padding-bottom:18px;overflow:hidden}
+.logo{float:left;font-family:var(--f-serif);font-weight:700;font-size:1.8rem;text-decoration:none;line-height:1;letter-spacing:.01em}
+.logo small{display:block;font-family:var(--f-body);font-weight:600;font-size:.6rem;letter-spacing:.3em;text-transform:uppercase;color:var(--terra-deep);margin-top:5px}
+.hnav{float:right;padding-top:4px}
+.hnav a{display:inline-block;margin-left:26px;font-weight:500;font-size:.92rem;text-decoration:none;color:var(--muted)}
+.hnav a:hover{color:var(--char)}
+.hnav a.cta{color:var(--char);background:var(--terra);padding:10px 20px;border-radius:999px;font-weight:600}
+.hnav a.cta:hover{background:#D67F63;color:var(--char)}
+
+/* hero */
+.hero{background:var(--ivory)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding-top:64px;padding-bottom:76px}
+.hero .copy{min-width:0}
+.hero h1{font-size:clamp(3rem,8vw,5.6rem);margin:16px 0 0}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--terra-deep)}
+.hero p.lede{font-size:1.15rem;color:var(--muted);max-width:33em;margin:24px 0 32px}
+.hero p.lede b{color:var(--char);font-weight:600}
+.art{max-width:380px;width:100%;margin:0 auto}
+.chips{margin:6px 0 0;padding:0;list-style:none}
+.chips li{display:inline-block;font-size:.84rem;font-weight:500;color:var(--char2);background:var(--sand);border:1px solid var(--line);border-radius:999px;padding:6px 14px;margin:0 8px 8px 0}
+
+section.block{padding-top:88px;padding-bottom:88px}
+.sh{max-width:640px;margin-bottom:40px}
+.sh h2{font-size:clamp(2.4rem,6.5vw,4rem);margin-top:12px}
+.sh p{margin:16px 0 0;color:var(--muted);font-size:1.08rem}
+.dark .sh p{color:var(--dim-d)}
+.sand{background:var(--sand)}
+.dark{background:var(--char);color:var(--ivory)}
+
+/* first time */
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.trio .c{background:var(--ivory);border:1px solid var(--line);border-radius:22px;padding:30px 26px;min-width:0}
+.trio .ic{display:block;width:40px;margin-bottom:18px;color:var(--terra-deep)}
+.trio h3{font-size:1.9rem}
+.trio p{margin:10px 0 0;color:var(--muted);font-size:1rem}
+
+/* jodi */
+.jodi{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.portrait{max-width:340px;width:100%;margin:0 auto;aspect-ratio:3/4;border-radius:999px 999px 24px 24px;background:linear-gradient(160deg,#E9C9BB,#C86D51);display:block;position:relative;overflow:hidden}
+.portrait span{position:absolute;left:0;right:0;top:46%;transform:translateY(-50%);text-align:center;font-family:var(--f-serif);font-size:clamp(4.5rem,14vw,7rem);font-weight:600;color:var(--ivory);letter-spacing:.04em}
+.portrait small{position:absolute;left:0;right:0;bottom:22px;text-align:center;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--char);font-weight:600}
+.jodi h2{font-size:clamp(2.4rem,6.5vw,4rem);margin:12px 0 18px}
+.jodi p{color:var(--dim-d);font-size:1.1rem;margin:0 0 16px;max-width:36em}
+.jodi p b{color:var(--ivory);font-weight:600}
+
+/* studio */
+.feat{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin:0;padding:0;list-style:none;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--ivory)}
+.feat li{padding:28px 20px;border-left:1px solid var(--line);min-width:0;text-align:left}
+.feat li:first-child{border-left:0}
+.feat .ic{display:block;width:34px;margin-bottom:14px;color:var(--terra-deep)}
+.feat h3{font-size:1.5rem;line-height:1.1}
+.feat p{margin:8px 0 0;color:var(--muted);font-size:.93rem;line-height:1.45}
+
+/* visit */
+.visit{display:grid;grid-template-columns:1.1fr .9fr;gap:0;border-radius:26px;overflow:hidden;border:1px solid var(--line);background:var(--ivory)}
+.visit>div{padding:clamp(28px,5vw,52px);min-width:0}
+.visit>div+div{background:var(--terra);color:var(--char)}
+.visit h2{font-size:clamp(2.4rem,6.5vw,4rem);margin:12px 0 22px}
+.addr{font-family:var(--f-serif);font-weight:600;font-size:clamp(1.7rem,4.4vw,2.3rem);line-height:1.15}
+.addr span{display:block;color:var(--muted);font-weight:500}
+.visit .btns{margin-top:26px}
+.visit .eyebrow.k{color:var(--char);opacity:.8}
+.phone{display:inline-block;font-family:var(--f-serif);font-weight:700;font-size:clamp(2.2rem,7vw,3.2rem);text-decoration:none;line-height:1;margin:6px 0 20px;border-bottom:3px solid var(--char)}
+.visit .note{margin:0 0 22px;font-size:1rem}
+.visit .note small{display:block;margin-top:6px;font-size:.92rem;opacity:.9}
+.visit .btn.dk{background:var(--char);border-color:var(--char);color:var(--ivory)}
+.visit .btn.dk:hover{background:#000;border-color:#000}
+
+/* closer */
+.closer{background:var(--char);color:var(--ivory);text-align:center;padding:92px 0}
+.closer h2{font-size:clamp(2.6rem,8vw,5rem)}
+.closer h2 em{font-style:italic;font-weight:500;color:var(--rose)}
+.closer p{color:var(--dim-d);margin:16px auto 30px;max-width:30em}
+footer{background:#0F0D0D;color:var(--dim-d);padding:34px 0 40px;font-size:.88rem;text-align:center}
+footer b{color:var(--ivory);font-weight:600}
+footer p{margin:6px 0}
+
+.mbar{display:none}
+
+@media (max-width:900px){
+  .trio{grid-template-columns:1fr}
+  .jodi,.visit{grid-template-columns:1fr}
+  .jodi{gap:36px}
+  .feat{grid-template-columns:1fr 1fr}
+  .feat li:nth-child(odd){border-left:0}
+  .feat li:nth-child(n+3){border-top:1px solid var(--line)}
+  .feat li:last-child{grid-column:1/-1;border-left:0}
+  .hnav a:not(.cta){display:none}
+}
+@media (max-width:720px){
+  body{padding-bottom:80px}
+  .hero .wrap{grid-template-columns:1fr;gap:34px;padding-top:40px;padding-bottom:56px}
+  .art{max-width:280px}
+  .hnav{display:none}
+  .logo{float:none;display:block;text-align:center}
+  section.block{padding-top:64px;padding-bottom:64px}
+  .closer{padding:64px 0}
+  .mbar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--ivory);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));font-size:0;white-space:nowrap}
+  .mbar a{display:inline-block;width:calc(50% - 5px);margin:0 5px 0 0;font-size:.92rem;padding:13px 6px}
+  .mbar a+a{margin:0 0 0 5px}
+}
+@media (max-width:440px){
+  .feat{grid-template-columns:1fr}
+  .feat li{border-left:0!important;border-top:1px solid var(--line)}
+  .feat li:first-child{border-top:0}
+  .btns .btn{display:block;margin-right:0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto} .btn{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="concept">Concept preview by <b>Senzo Phahlane</b> for Bare Haven. Not the studio's official website.</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top">Bare Haven<small>Esthetics · Atlanta</small></a>
+    <nav class="hnav" aria-label="Main">
+      <a href="#first">First visit</a>
+      <a href="#jodi">Meet Jodi</a>
+      <a href="#studio">The studio</a>
+      <a href="#visit">Visit</a>
+      <a class="cta" href="https://mysite.vagaro.com/barehaven" target="_blank" rel="noopener noreferrer">Book now</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="copy">
+        <div class="eyebrow">Esthetics studio · Atlanta, GA</div>
+        <h1>A calm place to <em>take care</em> of you.</h1>
+        <p class="lede">Welcome to Bare Haven with Jodi W. <b>Easy conversation, fast and clean service,</b> and a room where first-timers feel looked after from the moment they walk in.</p>
+        <div class="btns">
+          <a class="btn" href="https://mysite.vagaro.com/barehaven" target="_blank" rel="noopener noreferrer">Book on Vagaro</a>
+          <a class="btn alt" href="tel:+16785192120">Call (678) 519-2120</a>
+        </div>
+        <ul class="chips">
+          <li>Walk-ins welcome</li><li>Free parking</li><li>Cash or card</li>
+        </ul>
+      </div>
+      <div class="art" aria-hidden="true">
+        <svg viewBox="0 0 400 480" focusable="false">
+          <path d="M20 470 V200 C20 90 100 20 200 20 S380 90 380 200 V470 Z" fill="#F1EBE1" stroke="#1B1918" stroke-width="2.4"/>
+          <path d="M44 470 V204 C44 106 112 44 200 44 S356 106 356 204 V470" fill="none" stroke="#C86D51" stroke-width="1.6" stroke-dasharray="3 7" stroke-linecap="round"/>
+          <circle cx="200" cy="170" r="52" fill="#E9C9BB"/>
+          <circle cx="200" cy="170" r="52" fill="none" stroke="#C86D51" stroke-width="2"/>
+          <path d="M120 470 C120 400 140 360 170 330" fill="none" stroke="#1B1918" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M170 330 C150 322 140 306 144 290 C162 292 174 306 170 330 Z" fill="#C86D51"/>
+          <path d="M146 392 C128 388 116 374 118 358 C136 360 148 374 146 392 Z" fill="#C86D51" opacity=".8"/>
+          <path d="M138 420 C158 414 170 398 166 382 C148 384 136 398 138 420 Z" fill="#1B1918" opacity=".85"/>
+          <path d="M280 470 C280 410 262 372 236 346" fill="none" stroke="#1B1918" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M236 346 C256 340 268 326 264 310 C246 312 234 326 236 346 Z" fill="#1B1918" opacity=".85"/>
+          <path d="M268 412 C286 408 298 394 296 378 C278 380 266 394 268 412 Z" fill="#C86D51"/>
+          <path d="M256 440 C238 436 228 424 230 410 C246 412 258 424 256 440 Z" fill="#C86D51" opacity=".8"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="block sand" id="first">
+    <div class="wrap">
+      <div class="sh">
+        <div class="eyebrow">First time here?</div>
+        <h2>You're in good hands.</h2>
+        <p>Trying something new can feel like a lot. Here's what to expect at Bare Haven.</p>
+      </div>
+      <div class="trio">
+        <div class="c">
+          <span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M24 41 C8 30 6 20 12 14 C17 9 22 12 24 17 C26 12 31 9 36 14 C42 20 40 30 24 41 Z"/></svg></span>
+          <h3>Welcoming &amp; reassuring</h3>
+          <p>New to esthetics? Jodi makes first-time clients feel comfortable and at ease.</p>
+        </div>
+        <div class="c">
+          <span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 10 H42 V32 H22 L12 41 V32 H6 Z"/><path d="M16 21 q8 6 16 0"/></svg></span>
+          <h3>Laidback &amp; funny</h3>
+          <p>Good conversation, plenty of laughs, and zero pressure.</p>
+        </div>
+        <div class="c">
+          <span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="24" cy="26" r="15"/><path d="M24 17 V26 L30 30"/><path d="M19 5 H29"/></svg></span>
+          <h3>Fast &amp; clean</h3>
+          <p>Efficient service in a spotless room, so you're in and out feeling great.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block dark" id="jodi">
+    <div class="wrap">
+      <div class="jodi">
+        <div class="portrait" role="img" aria-label="Placeholder for a portrait of Jodi W.">
+          <span>JW</span>
+          <small>Photo of Jodi coming soon</small>
+        </div>
+        <div>
+          <div class="eyebrow">Meet your esthetician</div>
+          <h2>Hi, I'm Jodi.</h2>
+          <p>Bare Haven is Jodi W.'s studio in South Atlanta, near College Park. Clients <b>come back for the way it feels</b>: relaxed, friendly and never rushed through the good parts.</p>
+          <p>Bring your questions, your stories or your quiet. Either way, you'll leave feeling taken care of.</p>
+          <div class="btns" style="margin-top:26px">
+            <a class="btn" href="https://mysite.vagaro.com/barehaven" target="_blank" rel="noopener noreferrer">Book with Jodi</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="studio">
+    <div class="wrap">
+      <div class="sh">
+        <div class="eyebrow">The studio</div>
+        <h2>Easy to get to. Easy to be in.</h2>
+        <p>A few details that make a visit simple.</p>
+      </div>
+      <ul class="feat">
+        <li>
+          <span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="9" width="38" height="30" rx="3"/><path d="M5 20 H43"/></svg></span>
+          <h3>Large rooms</h3><p>Plenty of space to relax and move around.</p>
+        </li>
+        <li>
+          <span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="22" cy="8" r="3.4"/><path d="M22 14 V26 H32 L36 38"/><path d="M22 20 H31"/><path d="M16 26 A10 10 0 1 0 30 38"/></svg></span>
+          <h3>Wheelchair accessible</h3><p>Roomy spaces that are accessible for everyone.</p>
+        </li>
+        <li>
+          <span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 24 C6 16 12 10 20 10 H28 C36 10 42 16 42 24 V36 H6 Z"/><circle cx="14" cy="36" r="4" fill="#FAF7F2"/><circle cx="34" cy="36" r="4" fill="#FAF7F2"/></svg></span>
+          <h3>Free parking</h3><p>Park for free right at the studio.</p>
+        </li>
+        <li>
+          <span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 42 V20 H38 V42"/><path d="M6 20 L10 8 H38 L42 20"/><path d="M20 42 V30 H28 V42"/></svg></span>
+          <h3>Walk-ins welcome</h3><p>Booking is easy, and walk-ins are welcome too.</p>
+        </li>
+        <li>
+          <span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="12" width="40" height="26" rx="3"/><path d="M4 20 H44"/><path d="M10 30 H18"/></svg></span>
+          <h3>Cash or card</h3><p>Pay whichever way is easiest for you.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block sand" id="visit">
+    <div class="wrap">
+      <div class="visit">
+        <div>
+          <div class="eyebrow">Visit Bare Haven</div>
+          <h2>Find us in South Atlanta.</h2>
+          <div class="addr">5611 West Fayetteville Road, Suite 111<span>Atlanta, GA 30349</span></div>
+          <p style="margin:14px 0 0;color:var(--muted)">Near College Park.</p>
+          <div class="btns">
+            <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=5611+W+Fayetteville+Rd+%23111+Atlanta+GA+30349" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+          </div>
+        </div>
+        <div>
+          <div class="eyebrow k">Call the studio</div>
+          <a class="phone" href="tel:+16785192120">(678) 519-2120</a>
+          <p class="note">Walk-ins welcome, and booking is easy.<small>Open times are shown on Vagaro. Call if you'd like to check before you come.</small></p>
+          <a class="btn dk" href="https://mysite.vagaro.com/barehaven" target="_blank" rel="noopener noreferrer">Book on Vagaro</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="closer">
+    <div class="wrap">
+      <h2>Your <em>haven</em> is waiting.</h2>
+      <p>Book ahead, call, or stop by. Jodi would love to see you.</p>
+      <div class="btns">
+        <a class="btn" href="https://mysite.vagaro.com/barehaven" target="_blank" rel="noopener noreferrer">Book on Vagaro</a>
+        <a class="btn alt" href="tel:+16785192120">Call now</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>Bare Haven</b> · 5611 West Fayetteville Road, Suite 111, Atlanta, GA 30349 · (678) 519-2120</p>
+    <p>Concept preview by Senzo Phahlane. Details will be confirmed with the studio.</p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn alt" href="tel:+16785192120">Call</a>
+  <a class="btn" href="https://mysite.vagaro.com/barehaven" target="_blank" rel="noopener noreferrer">Book now</a>
+</div>
+
+</body>
+</html>
